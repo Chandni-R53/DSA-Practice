@@ -132,6 +132,7 @@ DSA-Practice/
 | 29-10-2026 | Rotate List | Linked List | Medium |
 | 04-11-2026 | Next Greater Node In Linked List | Linked List | Medium |
 | 05-11-2026 | Remove Nodes From Linked List | Linked List | Medium |
+| 11-11-2026 | Delete Nodes From Linked List Present in Array | Linked List + HashSet | Medium |
 
 ---
 
