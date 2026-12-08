@@ -135,6 +135,7 @@ DSA-Practice/
 | 11-11-2026 | Delete Nodes From Linked List Present in Array | Linked List + HashSet | Medium |
 | 07-12-2026 | Remove All Adjacent Duplicates In String | Stack | Easy |
 | 07-12-2026 | Valid Parentheses | Stack | Easy |
+| 08-12-2026 | Baseball Game | Stack | Easy |
 
 ---
 
