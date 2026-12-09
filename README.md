@@ -136,6 +136,7 @@ DSA-Practice/
 | 07-12-2026 | Remove All Adjacent Duplicates In String | Stack | Easy |
 | 07-12-2026 | Valid Parentheses | Stack | Easy |
 | 08-12-2026 | Baseball Game | Stack | Easy |
+| 09-12-2026 | Min Stack | Stack | Medium |
 
 ---
 
