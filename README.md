@@ -139,6 +139,7 @@ DSA-Practice/
 | 09-12-2026 | Min Stack | Stack | Medium |
 | 11-12-2026 | Next Greater Element I | Monotonic Stack + HashMap | Easy |
 | 13-12-2026 | Daily Temperatures | Monotonic Stack | Medium |
+| 15-12-2026 | Next Greater Element II | Monotonic Stack | Medium |
 
 ---
 
