@@ -140,7 +140,8 @@ DSA-Practice/
 | 11-12-2026 | Next Greater Element I | Monotonic Stack + HashMap | Easy |
 | 13-12-2026 | Daily Temperatures | Monotonic Stack | Medium |
 | 15-12-2026 | Next Greater Element II | Monotonic Stack | Medium |
-| 15-12-2026 | Validate Stack Sequences | Stack | Medium |
+| 17-12-2026 | Validate Stack Sequences | Stack | Medium |
+| 18-12-2026 | Design a Stack With Increment Operation | Stack | Medium |
 
 ---
 
